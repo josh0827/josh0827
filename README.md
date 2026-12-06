@@ -30,32 +30,36 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/josh0827/control-caudal-pid-s7-1200"><img src="https://raw.githubusercontent.com/josh0827/control-caudal-pid-s7-1200/main/docs/img/hmi-flujo-simulacion-tia.png" alt="HMI del lazo de caudal"></a>
+<a href="https://github.com/josh0827/control-caudal-pid-s7-1200"><img src="https://raw.githubusercontent.com/josh0827/josh0827/main/img/pid-hmi-flujo.png" width="100%" alt="Pantalla Flujo del HMI del lazo de caudal"></a>
 <h3><a href="https://github.com/josh0827/control-caudal-pid-s7-1200">Control PID de caudal · PLC S7-1200</a></h3>
 Lazo cerrado de caudal en una planta de tanques real: <code>PID_Compact</code>, variador SINAMICS V20 y HMI TP1500 en WinCC. Caracterización, lógica de válvulas y puesta en marcha en el laboratorio.<br>
 <sub>Closed-loop flow control on a real tank plant. <a href="https://josh0827.github.io/control-caudal-pid-s7-1200/">Demo interactiva</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/josh0827/adau1701-audio-controller"><img src="https://raw.githubusercontent.com/josh0827/adau1701-audio-controller/main/docs/img/pcb-3d.png" alt="Render 3D de la tarjeta ADAU1701"></a>
-<h3><a href="https://github.com/josh0827/adau1701-audio-controller">Tarjeta de audio digital ADAU1701</a></h3>
-PCB de 4 capas en Altium con SigmaDSP ADAU1701, STM32H743 y ESP32-S3: 163 componentes, 0 violaciones de DRC, con BOM y gerbers listos para fabricar.<br>
-<sub>4-layer audio DSP board designed in Altium Designer.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/josh0827/IA_Doom_agent"><img src="https://raw.githubusercontent.com/josh0827/IA_Doom_agent/main/sustentacion/img/deteccion.jpg" alt="Detección de enemigos con YOLOv8 en ViZDoom"></a>
+<a href="https://github.com/josh0827/IA_Doom_agent"><img src="https://raw.githubusercontent.com/josh0827/josh0827/main/img/doom-deteccion-yolo.jpg" width="100%" alt="Detección de enemigos con YOLOv8 en ViZDoom"></a>
 <h3><a href="https://github.com/josh0827/IA_Doom_agent">Agente de Doom: YOLOv8 + Double DQN</a></h3>
 Un detector YOLOv8 convierte cada imagen del juego en información y un agente Double DQN aprende a sobrevivir en ViZDoom. Mi parte: el entorno y la política de aprendizaje por refuerzo.<br>
 <sub>YOLOv8 perception + Double DQN agent on ViZDoom (team of two).</sub>
 </td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/josh0827/adau1701-audio-controller"><img src="https://raw.githubusercontent.com/josh0827/josh0827/main/img/pcb-adau1701-horizontal.png" width="100%" alt="Render 3D de la tarjeta de audio ADAU1701"></a>
+<h3><a href="https://github.com/josh0827/adau1701-audio-controller">Tarjeta de audio digital ADAU1701</a></h3>
+PCB de 4 capas diseñada en Altium con SigmaDSP ADAU1701, STM32H743 y ESP32-S3: 163 componentes, 0 violaciones de DRC, con esquemáticos, BOM y gerbers listos para fabricar.<br>
+<sub>4-layer audio DSP board designed in Altium Designer, ready for manufacturing.</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/josh0827/Real-time-systems">Sistemas en tiempo real · Zephyr RTOS</a></h3>
-Laboratorios sobre Zephyr RTOS en microcontroladores, con la temporización medida con analizador lógico.<br>
-<sub>Real-time systems labs on Zephyr RTOS, timing measured with a logic analyzer.</sub>
+Firmware de un nodo de riego en Zephyr RTOS sobre ESP32-C6 y NUCLEO-L476RG, con los requisitos de tiempo verificados con analizador lógico y análisis de tiempos de respuesta. En pareja.<br>
+<sub>Irrigation-node firmware on Zephyr RTOS; timing requirements verified with a logic analyzer and response-time analysis.</sub>
+</td>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/josh0827/ISIA-Ingenieria-de-Sistemas-Inteligentes-y-Autonomos">Sitio del semillero ISIA</a></h3>
-Web del semillero de investigación ISIA de la Universidad Nacional, en Next.js y TypeScript.<br>
-<sub>Research group website built with Next.js and TypeScript.</sub>
+Web del semillero de investigación ISIA de la Universidad Nacional, sede Manizales, en Next.js, TypeScript y PostgreSQL.<br>
+<sub>Research group website built with Next.js, TypeScript and PostgreSQL.</sub>
 </td>
 </tr>
 </table>
